@@ -1,8 +1,8 @@
 {
   "Name": "VCORE8-LINUX-AMD64",
-  "Version": "8.0.2199",
-  "URL": "https://github.com/SVIDIA/vcore8_update/releases/download/v8.0.2199-linux-amd64/vcore8_8.0.2199_amd64.deb",
+  "Version": "8.0.2207",
+  "URL": "https://github.com/SVIDIA/vcore8_update/releases/download/v8.0.2207-linux-amd64/vcore8_8.0.2207_amd64.deb",
   "INFO_URL": "https://github.com/SVIDIA/vcore8_update#readme",
-  "SHA256": "f3b1704737e4ce42e99967a5ced1a138db9766d9febe76e20bfade3f7cefe850",
-  "Size": 102995016
+  "SHA256": "d5e03cfe46bfbbc2629170450f7487148ef6e2efe92119562a1a03f6a3d084b4",
+  "Size": 102996284
 }
