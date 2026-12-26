@@ -1,8 +1,8 @@
 {
   "Name": "VCORE8",
-  "Version": "8.0.2270.0",
-  "URL": "https://github.com/SVIDIA/vcore8_update/releases/download/v8.0.2270.0/vcore8-update-8.0.2270.0.exe",
+  "Version": "8.0.2461.0",
+  "URL": "https://github.com/SVIDIA/vcore8_update/releases/download/v8.0.2461.0/vcore8-update-8.0.2461.0.exe",
   "INFO_URL": "https://github.com/SVIDIA/vcore8_update#readme",
-  "SHA256": "3b2e0af0b94edfdd1bb59b91c129f2e99de70adbcb7ee40a640ed1ef63ad06e6",
-  "Size": 93008336
+  "SHA256": "40af1768547559ff1f01bd5d64e685846bab1792a27d1fb9c071ffa5b3e6e63a",
+  "Size": 93094488
 }
